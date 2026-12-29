@@ -38,3 +38,8 @@ Use this manifest URL in Foundry's **Install Module** dialog:
 - The item volume field seeds the playlist track volume. You can fine-tune it later in the Audio tab.
 - Automatic trigger detection is built around `dnd5e` item chat messages.
 - Browser audio still requires each client to have interacted with Foundry at least once because of browser autoplay policies.
+
+## License
+
+Original work by cyy1133 is available under the [MIT + No Capture License (MITNC-1.1)](LICENSE).
+Music and other media supplied by users remain subject to their own licenses.
